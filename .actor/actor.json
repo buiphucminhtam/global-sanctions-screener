@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "global-sanctions-screener",
   "title": "Global Sanctions Screener (OFAC SDN, Non-SDN, UN & UK FCDO)",
-  "description": "Screen companies and individuals in one API or MCP call against four official government sanctions lists: U.S. OFAC SDN (with ALT aliases), U.S. OFAC Non-SDN Consolidated, UN Security Council Consolidated, and UK FCDO Sanctions List. Returns fuzzy/token match scores, aliases, programs, citations, and fail-safe INCOMPLETE status when any selected list errors.",
+  "description": "Screen companies and individuals against official OFAC SDN, Non-SDN, UN Consolidated, and UK FCDO sanctions lists in one API or MCP call. Returns fuzzy/token scores, aliases, citations, and fail-safe INCOMPLETE status on list errors.",
   "version": "1.0",
   "meta": {
     "templateId": "js-start"
