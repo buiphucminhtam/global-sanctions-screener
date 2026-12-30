@@ -1,0 +1,15 @@
+{
+  "apify-actor-start": {
+    "eventTitle": "Actor Start",
+    "eventDescription": "Charged once per run start (minimum 1 event per GB of memory, default 0.125-0.5 GB).",
+    "isOneTimeEvent": true,
+    "eventPriceUsd": 0.00005
+  },
+  "sanctions-check": {
+    "eventTitle": "Sanctions Screening Check",
+    "eventDescription": "Charged once per unique name returning a MATCH or CLEAR result. Zero charge on empty input, non-Latin unsupported scripts, or INCOMPLETE results when any selected list failed.",
+    "isOneTimeEvent": false,
+    "isPrimaryEvent": true,
+    "eventPriceUsd": 0.015
+  }
+}

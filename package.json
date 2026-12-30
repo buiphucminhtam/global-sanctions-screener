@@ -1,0 +1,18 @@
+{
+  "name": "global-sanctions-screener",
+  "version": "1.0.0",
+  "description": "Screen companies and individuals against official OFAC SDN, OFAC Non-SDN Consolidated, UN Consolidated, and UK FCDO sanctions lists with transparent match scores, list health status, and official source citations.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/unit.test.mjs",
+    "test:live": "node --test test/live.test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

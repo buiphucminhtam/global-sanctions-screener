@@ -1,0 +1,49 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "query": { "type": "string" },
+      "normalizedQuery": { "type": "string" },
+      "screeningStatus": {
+        "type": "string",
+        "enum": ["MATCH", "CLEAR", "INCOMPLETE"]
+      },
+      "hitCount": { "type": "integer" },
+      "highestScore": { "type": ["integer", "null"] },
+      "listsChecked": { "type": "array", "items": { "type": "string" } },
+      "listStatus": { "type": "object" },
+      "listErrors": { "type": "object" },
+      "matches": { "type": "array", "items": { "type": "object" } },
+      "citations": { "type": "array", "items": { "type": "object" } },
+      "fetchedAt": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Sanctions Screening Overview",
+      "transformation": {
+        "fields": [
+          "query",
+          "screeningStatus",
+          "hitCount",
+          "highestScore",
+          "listsChecked",
+          "fetchedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "query": { "label": "Screened Name", "format": "text" },
+          "screeningStatus": { "label": "Status", "format": "text" },
+          "hitCount": { "label": "Hits", "format": "number" },
+          "highestScore": { "label": "Top Score", "format": "number" },
+          "listsChecked": { "label": "Lists Checked", "format": "array" },
+          "fetchedAt": { "label": "Fetched At", "format": "date" }
+        }
+      }
+    }
+  }
+}
