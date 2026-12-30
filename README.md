@@ -145,3 +145,28 @@ Apify Free-plan runs are capped cleanly at **5 unique names per run** with a war
 ## Legal Disclaimer
 
 This Actor provides automated public-list string matching for research, workflow triage, and software integration only. Automated sanctions screening is **not** legal, financial, or regulatory compliance advice, and does not replace qualified compliance review, secondary identifier verification (DOB, nationality, address, vessel/IMO, or registration number), or official government portals. Always verify potential hits and coverage status directly against the cited official government sources.
+
+## Apify MCP Server Config
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "url": "https://mcp.apify.com/?actors=straightforward_quicklime_xfp/global-sanctions-screener",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+## Related B2B Compliance & Intelligence Actors
+
+| Actor | Best For | Primary Price |
+| :--- | :--- | :--- |
+| [B2B Entity & Counterparty Intelligence](https://apify.com/straightforward_quicklime_xfp/b2b-entity-intel) | GLEIF LEI + SEC EDGAR + USAspending + OpenFDA KYB dossier | `$0.025` / entity |
+| [Global Sanctions Screener](https://apify.com/straightforward_quicklime_xfp/global-sanctions-screener) | OFAC SDN, Non-SDN, UN & UK FCDO watchlist screening | `$0.015` / check |
+| [US Bank Risk & Failure Intelligence](https://apify.com/straightforward_quicklime_xfp/us-bank-risk-intel) | FDIC BankFind financials, failures, GLEIF & SEC holding-co checks | `$0.02` / bank |
+| [EU, UK & US Public Tenders & Federal Contracts](https://apify.com/straightforward_quicklime_xfp/eu-us-tender-intel) | EU TED v3, UK OCDS 1.1 & US federal procurement search | `$0.005` / record |
+| [SEC Form D Fundraising & Form 4 Insider Leads](https://apify.com/straightforward_quicklime_xfp/sec-form-d-leads) | Live private-placement fundraising & insider transaction leads | `$0.01` / lead |
